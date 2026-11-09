@@ -101,26 +101,26 @@
         .footer {
             margin-top: 40px;
             text-align: center;
-            font-size: 13px;
-            color: #999;
+            font-size: 14px;
+            color: #555;
             border-top: 1px solid #eee;
             padding-top: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px; /* Равномерные отступы между ссылками */
         }
 
-        /* Ссылка на группу ВК */
-        .vk-link {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            margin-top: 10px;
-            color: #0077FF; /* Фирменный синий цвет ВКонтакте */
+        /* Единый стиль для всех ссылок в подвале */
+        .footer-link, .vk-link, .site-link {
+            color: #2980b9;
             text-decoration: none;
             font-weight: 600;
-            transition: color 0.2s ease;
+            transition: color 0.2s ease, text-decoration 0.2s ease;
         }
 
-        .vk-link:hover {
-            color: #0056b3;
+        .footer-link:hover, .vk-link:hover, .site-link:hover {
+            color: #1a5c8a;
             text-decoration: underline;
         }
 
@@ -175,9 +175,16 @@
         </div>
 
         <div class="footer">
-            <div>&copy; Все права на набор фигур защищены.</div>
+            <a href="https://timvisio.ru/liczenzionnoe-soglashenie/" class="footer-link" target="_blank" rel="noopener noreferrer">
+                &copy; Все права на набор фигур защищены.
+            </a>
+            
             <a href="https://vk.com/visioforelectrician" target="_blank" class="vk-link" rel="noopener noreferrer">
                 Группа VK: Фигуры электрики для Visio
+            </a>
+            
+            <a href="https://timvisio.ru/" target="_blank" class="site-link" rel="noopener noreferrer">
+                Сайт TimVisio: https://timvisio.ru/
             </a>
         </div>
     </div>
